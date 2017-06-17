@@ -10,9 +10,11 @@ Example
 
 The description should contain the following headings and the related content:
 
-```#### What does your PR do?
+```
+#### What does your PR do?
 #### Description of Task you to be completed?
 #### How should this PR be manually tested?
 #### Any background context you want to provide?
-#### Screenshots (if available)```
+#### Screenshots (if available)
 #### Questions:
+```
