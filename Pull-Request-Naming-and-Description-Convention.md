@@ -12,7 +12,7 @@ The description should contain the following headings and the related content:
 
 ```
 #### What does your PR do?
-#### Description of Task you to be completed?
+#### Description of Task(s) you completed?
 #### How should this PR be manually tested?
 #### Any background context you want to provide?
 #### Screenshots (if available)
